@@ -1,12 +1,12 @@
 {
-  "version": "0.5.24",
+  "version": "0.5.25",
   "systems": {
     "aarch64-darwin": {
-      "cli": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.24/e8-0.5.24-aarch64-apple-darwin.tar.gz", "hash": "sha256-u+I+/wfeRhpHrJ1VNZ/tjZM2+Rk+qrDcsSF5XYMh4eI=" },
-      "app": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.24/E8-0.5.24-aarch64-apple-darwin.app.tar.gz", "hash": "sha256-ToCQNz7fnkmGnZcnYnSRqbyPIEYhKag+blpjKEI9TGM=" }
+      "cli": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.25/e8-0.5.25-aarch64-apple-darwin.tar.gz", "hash": "sha256-ZF+6/t4TBWIEhOkiNJfWjZiBQyy6cypIao6q3RtmUcQ=" },
+      "app": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.25/E8-0.5.25-aarch64-apple-darwin.app.tar.gz", "hash": "sha256-BGoAzUpyN8vz7EuW3bJSngGc9ZQ/NRpZxoFJO6PVRv8=" }
     },
     "x86_64-linux": {
-      "cli": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.24/e8-0.5.24-x86_64-unknown-linux-gnu.tar.gz", "hash": "sha256-Td0NJoNOhJ5LzWOw9AvXevB2xL659NytJ+uMb+rCiiY=" }
+      "cli": { "url": "https://github.com/e8-editor/e8/releases/download/v0.5.25/e8-0.5.25-x86_64-unknown-linux-gnu.tar.gz", "hash": "sha256-l/JXOc+HWyT5H4+D3FlNk+lAYNohHeQdhhBWdr/ybBM=" }
     }
   }
 }
